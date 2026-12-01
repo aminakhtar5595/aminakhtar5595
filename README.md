@@ -1,10 +1,20 @@
 # Hi, I'm Amin 👋
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Senior+Software+Engineer;Mobile+%26+Backend+Developer;Building+Products+That+Matter;Exploring+AI+%26+Open+Source" alt="Typing introduction" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
+</p>
+
 ### Senior Software Engineer | Mobile & Full-Stack Development
 
 I build scalable, user-focused applications with a strong background in mobile engineering and experience across backend development.
 
 With **6+ years of software engineering experience**, I primarily work with React Native, TypeScript, JavaScript, and Kotlin. I enjoy solving engineering problems, building reliable products, and exploring how AI can improve software development.
+
+🚀 **On a mission to contribute to the future of space technology.**
 
 ---
 
@@ -17,6 +27,7 @@ With **6+ years of software engineering experience**, I primarily work with Reac
 - 🧩 Interested in software architecture, scalable systems, and developer tools.
 - 🤖 Currently exploring AI agents, LLMs, and MCP integrations.
 - 🌍 Open to remote opportunities and international collaboration.
+- 🚀 Passionate about the future of space technology.
 
 ---
 
@@ -56,10 +67,8 @@ With **6+ years of software engineering experience**, I primarily work with Reac
 
 ## 🚀 Featured Projects
 
-Here are some projects I'm building and exploring. I'll continue adding open-source work as it becomes available.
-
 ### 💰 OurMoney
-A personal expense-tracking application designed to help users manage their finances. Future plans include shared budgeting features.
+A personal expense-tracking application designed to help users manage their finances, with plans for shared budgeting features.
 
 **Tech:** React Native · TypeScript
 
@@ -88,6 +97,19 @@ Exploring practical applications of AI agents, LLMs, MCP, and AI-assisted softwa
 
 ---
 
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
+</p>
+
+---
+
 ## 🌱 Currently Exploring
 
 - AI agents and LLM-powered applications
@@ -95,6 +117,7 @@ Exploring practical applications of AI agents, LLMs, MCP, and AI-assisted softwa
 - Scalable application architecture and system design
 - Modern React and React Native patterns
 - Open-source development and developer tooling
+- Space technology and its software ecosystem
 
 ---
 
@@ -102,10 +125,20 @@ Exploring practical applications of AI agents, LLMs, MCP, and AI-assisted softwa
 
 I'm always interested in connecting with engineers, collaborating on meaningful projects, and exploring new opportunities.
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/YOUR_USERNAME)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
+<p align="left">
+  <a href="https://github.com/YOUR_USERNAME">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="YOUR_LINKEDIN_URL">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:YOUR_EMAIL">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
 
 ---
 
-<sub>Building, learning, and improving — one commit at a time.</sub>
+<p align="center">
+  <i>Building, learning, and improving — one commit at a time.</i>
+</p>
