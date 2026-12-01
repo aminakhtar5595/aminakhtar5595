@@ -4,10 +4,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Senior+Software+Engineer;Mobile+%26+Backend+Developer;Building+Products+That+Matter;Exploring+AI+%26+Open+Source" alt="Typing introduction" />
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
-</p>
-
 ### Senior Software Engineer | Mobile & Full-Stack Development
 
 I build scalable, user-focused applications with a strong background in mobile engineering and experience across backend development.
@@ -77,8 +73,6 @@ With **6+ years of software engineering experience**, I primarily work with Reac
 ---
 
 ## 🤝 Let's Connect
-
-I'm always interested in connecting with engineers, collaborating on meaningful projects, and exploring new opportunities.
 
 <p align="left">
   <a href="YOUR_LINKEDIN_URL">
