@@ -65,38 +65,6 @@ With **6+ years of software engineering experience**, I primarily work with Reac
 
 ---
 
-## 🚀 Featured Projects
-
-### 💰 OurMoney
-A personal expense-tracking application designed to help users manage their finances, with plans for shared budgeting features.
-
-**Tech:** React Native · TypeScript
-
-[View Repository](https://github.com/YOUR_USERNAME/OURMONEY_REPO)
-
-### 📱 Mobile Engineering
-Open-source experiments, reusable components, and tools related to React Native and mobile application development.
-
-**Tech:** React Native · TypeScript · JavaScript
-
-[Explore Repositories](https://github.com/YOUR_USERNAME?tab=repositories)
-
-### ⚙️ Backend & API Development
-Projects and experiments exploring backend architecture, API development, database design, and scalable services.
-
-**Tech:** Node.js · NestJS · PostgreSQL
-
-[Explore Repositories](https://github.com/YOUR_USERNAME?tab=repositories)
-
-### 🤖 AI & Developer Tools
-Exploring practical applications of AI agents, LLMs, MCP, and AI-assisted software engineering.
-
-**Tech:** TypeScript · JavaScript · AI APIs
-
-[Explore Repositories](https://github.com/YOUR_USERNAME?tab=repositories)
-
----
-
 ## 📊 GitHub Statistics
 
 <p align="center">
