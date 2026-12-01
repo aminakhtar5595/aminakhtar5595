@@ -59,21 +59,10 @@ With **6+ years of software engineering experience**, I primarily work with Reac
 
 ---
 
-## 🌱 Currently Exploring
-
-- AI agents and LLM-powered applications
-- Model Context Protocol (MCP) and tool integrations
-- Scalable application architecture and system design
-- Modern React and React Native patterns
-- Open-source development and developer tooling
-- Space technology and its software ecosystem
-
----
-
 ## 🤝 Let's Connect
 
 <p align="left">
-  <a href="YOUR_LINKEDIN_URL">
+  <a href="https://www.linkedin.com/in/muhammad-amin-akhtar-63a466122/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 </p>
