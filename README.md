@@ -8,7 +8,7 @@
 
 I build scalable, user-focused applications with a strong background in mobile engineering and experience across backend development.
 
-With **6+ years of software engineering experience**, I primarily work with React Native, TypeScript, JavaScript, and Kotlin. I enjoy solving engineering problems, building reliable products, and exploring how AI can improve software development.
+With **7+ years of software engineering experience**, I primarily work with React Native, TypeScript, JavaScript, and Kotlin. I enjoy solving engineering problems, building reliable products, and exploring how AI can improve software development.
 
 ---
 
