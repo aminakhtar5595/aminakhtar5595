@@ -25,37 +25,67 @@ With **7+ years of software engineering experience**, I primarily work with Reac
 
 ---
 
+## ⭐ Featured Projects
+
+A collection of projects focused on solving practical engineering problems and building useful developer tools.
+
+🩺 **[Sync Doctor](https://github.com/aminakhtar5595/sync-doctor)** — Inspect offline sync dumps, diagnose synchronization issues, and safely replay operations.
+
+🤖 **[RN AI Eval](https://github.com/aminakhtar5595/rn-ai-eval)** — Evaluate AI responses, trace LLM behavior, and catch AI regressions in React Native applications before release.
+
+🎨 **[Theme Bridge](https://github.com/aminakhtar5595/theme-bridge)** — A React Native theming solution with system-aware light and dark design tokens and synchronized color animations.
+
+📡 **[Peer Share](https://github.com/aminakhtar5595/peer-share)** — Peer-to-peer communication designed to keep working when network connectivity drops.
+
+🔐 **[Biometric Gate](https://github.com/aminakhtar5595/biometric-gate)** — A biometric authentication solution for Expo and React Native applications, with automatic app locking and resume protection.
+
+🔄 **[Outbox List](https://github.com/aminakhtar5595/outbox-list)** — An offline-first synchronization example featuring optimistic updates, durable mutation queues, and conflict handling.
+
+⏱️ **[Folio Spark](https://github.com/aminakhtar5595/folio-spark)** — A minimal Pomodoro timer designed to support focused deep-work sessions.
+
+💡 **[Smart Light Remote](https://github.com/aminakhtar5595/smart-light-remote)** — A mobile application for controlling smart lights remotely.
+
+---
+
 ## 🧰 Tech Stack
 
-**Languages**
+### Languages
 
-![JavaScript](https://img.shields.io/badge/JavaScript-20232A?style=flat&logo=javascript&logoColor=F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-20232A?style=flat&logo=typescript&logoColor=3178C6)
-![Kotlin](https://img.shields.io/badge/Kotlin-20232A?style=flat&logo=kotlin&logoColor=7F52FF)
+<p>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
+</p>
 
-**Frontend & Mobile**
+### Frontend & Mobile
 
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Expo](https://img.shields.io/badge/Expo-20232A?style=flat&logo=expo&logoColor=FFFFFF)
-![Android](https://img.shields.io/badge/Android-20232A?style=flat&logo=android&logoColor=3DDC84)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-20232A?style=flat&logo=jetpackcompose&logoColor=4285F4)
+<p>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
+  <img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" alt="Expo" />
+  <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android" />
+  <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose" />
+</p>
 
-**Backend & Databases**
+### Backend & Databases
 
-![Node.js](https://img.shields.io/badge/Node.js-20232A?style=flat&logo=nodedotjs&logoColor=5FA04E)
-![NestJS](https://img.shields.io/badge/NestJS-20232A?style=flat&logo=nestjs&logoColor=E0234E)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-20232A?style=flat&logo=postgresql&logoColor=4169E1)
-![MySQL](https://img.shields.io/badge/MySQL-20232A?style=flat&logo=mysql&logoColor=4479A1)
+<p>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" alt="NestJS" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+</p>
 
-**Tools & Engineering**
+### Tools & Engineering
 
-![Git](https://img.shields.io/badge/Git-20232A?style=flat&logo=git&logoColor=F05032)
-![Docker](https://img.shields.io/badge/Docker-20232A?style=flat&logo=docker&logoColor=2496ED)
-![Jenkins](https://img.shields.io/badge/Jenkins-20232A?style=flat&logo=jenkins&logoColor=D24939)
-![Fastlane](https://img.shields.io/badge/Fastlane-20232A?style=flat&logo=fastlane&logoColor=00F200)
-![Firebase](https://img.shields.io/badge/Firebase-20232A?style=flat&logo=firebase&logoColor=FFCA28)
-![Sentry](https://img.shields.io/badge/Sentry-20232A?style=flat&logo=sentry&logoColor=FFFFFF)
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white" alt="Jenkins" />
+  <img src="https://img.shields.io/badge/Fastlane-00F200?style=for-the-badge&logo=fastlane&logoColor=black" alt="Fastlane" />
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" />
+  <img src="https://img.shields.io/badge/Sentry-362D59?style=for-the-badge&logo=sentry&logoColor=white" alt="Sentry" />
+</p>
 
 ---
 
