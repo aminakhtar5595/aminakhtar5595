@@ -1,25 +1,31 @@
+
 # A Man on a Mission 🚀
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Senior+Software+Engineer;Mobile+%26+Backend+Developer;Building+Products+That+Matter;Exploring+AI+%26+Open+Source" alt="Typing introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Senior+Full-Stack+Mobile+Engineer;Mobile+%26+Backend+Development;Building+Scalable+Digital+Products;Exploring+AI+%26+Emerging+Technologies" alt="Typing introduction" />
 </p>
 
-### Senior Software Engineer | Mobile & Full-Stack Development
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=aminakhtar5595&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
+</p>
 
-I’m a Software Engineer with **7 years of experience**, passionate about building reliable, scalable, and meaningful products. I work across the software development lifecycle, from crafting mobile experiences to designing backend systems, with a growing focus on AI-driven engineering.
+### Senior Full-Stack Mobile Engineer | Backend & AI-Native Development
+
+I'm a Software Engineer with **7 years of experience**, passionate about building reliable, scalable, and meaningful products. I work across the software development lifecycle, from crafting mobile experiences to designing backend systems, with a growing focus on AI-driven engineering.
 
 ---
 
 ## 👨‍💻 About Me
 
-- 📱 Experienced in building and maintaining production mobile applications.
-- 🛠️ Strong background in React Native, TypeScript, JavaScript, and Kotlin.
-- ⚙️ Experience developing backend services with Node.js and NestJS.
-- 🔄 Familiar with REST APIs, WebSockets, CI/CD, and application monitoring.
-- 🧩 Interested in software architecture, scalable systems, and developer tools.
-- 🤖 Currently exploring AI agents, LLMs, and MCP integrations.
-- 🌍 Open to remote opportunities and international collaboration.
-- 🚀 Passionate about the future of space technology.
+- 💻 **7+ years of experience** building and shipping end-to-end software products across backend, frontend, and mobile.
+- 📱 Strong expertise in cross-platform mobile development with React Native, React, TypeScript, JavaScript, and Kotlin.
+- ⚙️ Experienced in backend engineering, REST APIs, microservices, and real-time integrations using Node.js and NestJS.
+- 🗄️ Hands-on experience with database design, query optimization, and data management using PostgreSQL, MySQL, and Redis.
+- 🚀 Contributed to **7+ products serving over 1 million users**, taking features from development through production.
+- 🔄 Experienced in building scalable architectures, payment integrations, offline-first solutions, and CI/CD workflows.
+- 🤖 AI-native engineer leveraging AI tools, LLMs, and MCP integrations to improve engineering workflows and build AI-powered solutions.
+- 🌍 Open to international relocation, remote opportunities, and global collaboration.
+- 🚀 On a mission to contribute to the future of space technology.
 
 ---
 
@@ -72,6 +78,7 @@ A collection of projects focused on solving practical engineering problems and b
   <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" alt="NestJS" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
 </p>
 
 ### Tools & Engineering
