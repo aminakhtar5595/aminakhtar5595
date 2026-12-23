@@ -6,9 +6,7 @@
 
 ### Senior Software Engineer | Mobile & Full-Stack Development
 
-I build scalable, user-focused applications with a strong background in mobile engineering and experience across backend development.
-
-With **7+ years of software engineering experience**, I primarily work with React Native, TypeScript, JavaScript, and Kotlin. I enjoy solving engineering problems, building reliable products, and exploring how AI can improve software development.
+I’m a Software Engineer with **7 years of experience**, passionate about building reliable, scalable, and meaningful products. I work across the software development lifecycle, from crafting mobile experiences to designing backend systems, with a growing focus on AI-driven engineering.
 
 ---
 
