@@ -5,10 +5,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Senior+Full-Stack+Mobile+Engineer;Mobile+%26+Backend+Development;Building+Scalable+Digital+Products;Exploring+AI+%26+Emerging+Technologies" alt="Typing introduction" />
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=aminakhtar5595&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
-</p>
-
 ### Senior Software Engineer | Full-Stack Mobile & AI Engineering
 
 I'm a Software Engineer with **7 years of experience**, passionate about building reliable, scalable, and meaningful products. I work across the software development lifecycle, from crafting mobile experiences to designing backend systems, with a growing focus on AI-driven engineering.
