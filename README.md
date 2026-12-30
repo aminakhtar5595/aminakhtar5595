@@ -35,6 +35,8 @@ A collection of projects focused on solving practical engineering problems and b
 
 📄 **[Resume Tailor](https://github.com/aminakhtar5595/resume-tailor)** — An AI-powered tool for tailoring resumes to job descriptions, optimizing ATS keywords, and aligning professional experience with target roles.
 
+🎙️ **[Structured Voice Parser](https://github.com/aminakhtar5595/structured-voice-parser)** — A TypeScript parser that converts spoken or typed English into structured tasks, reminders, notes, and events, with typed fields and follow-up questions for missing or ambiguous details.
+
 🎨 **[Theme Bridge](https://github.com/aminakhtar5595/theme-bridge)** — A React Native theming solution with system-aware light and dark design tokens and synchronized color animations.
 
 📡 **[Peer Share](https://github.com/aminakhtar5595/peer-share)** — Peer-to-peer communication designed to keep working when network connectivity drops.
